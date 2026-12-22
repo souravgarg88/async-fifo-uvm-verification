@@ -1,0 +1,5 @@
+*.log
+simv*
+csrc/
+work/
+transcript
