@@ -64,3 +64,6 @@ The scoreboard prints pass/fail read counts, overflow/underflow attempt counts, 
 - Gray-code pointer synchronization with 2-flop synchronizers.
 - Full/empty generation in separate clock domains.
 - Multi-clock UVM monitoring and queue-based scoreboarding.
+
+## Test plan
+Dual-clock testbench (100 MHz write, 71 MHz read) with 300 constrained-random transfers, queue-based scoreboard, full/empty and overflow/underflow checks.
