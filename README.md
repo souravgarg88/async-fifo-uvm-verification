@@ -67,3 +67,9 @@ The scoreboard prints pass/fail read counts, overflow/underflow attempt counts, 
 
 ## Test plan
 Dual-clock testbench (100 MHz write, 71 MHz read) with 300 constrained-random transfers, queue-based scoreboard, full/empty and overflow/underflow checks.
+
+## Verification Features
+- Dual-clock environment (100 MHz write / 71 MHz read), queue-based scoreboard
+- Directed boundary tests (full, empty, overflow, underflow, simultaneous read/write) + 300 constrained-random transfers
+- SVA flag checks, coverage cross of occupancy vs. operation
+- CDC safety: Gray-code pointers, 2-flop synchronizers, extra-bit full/empty detection
