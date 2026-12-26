@@ -73,3 +73,6 @@ Dual-clock testbench (100 MHz write, 71 MHz read) with 300 constrained-random tr
 - Directed boundary tests (full, empty, overflow, underflow, simultaneous read/write) + 300 constrained-random transfers
 - SVA flag checks, coverage cross of occupancy vs. operation
 - CDC safety: Gray-code pointers, 2-flop synchronizers, extra-bit full/empty detection
+
+## Notes
+- Write and read sides have separate active-low resets (`wr_rst_n` / `rd_rst_n`), one per clock domain.
